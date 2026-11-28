@@ -72,9 +72,11 @@ export const ExperienceSection = () => {
           transition={{ duration: 0.7, ease: "easeOut" }}
           className="text-center mb-20"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-primary/30 bg-primary/5 text-primary text-sm font-medium mb-5">
-            <Building2 className="w-4 h-4" />
-            Professional & Organizational Experience
+          <div className="flex justify-center mb-5">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-primary/30 bg-primary/5 text-primary text-sm font-medium">
+              <Building2 className="w-4 h-4" />
+              Professional & Organizational Experience
+            </div>
           </div>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-bold mb-4 section-title-underline">
             Experience
