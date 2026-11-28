@@ -69,7 +69,7 @@ export const skills = {
     },
     {
       name: "Backend Development",
-      skills: ["Node.js", "Flask", "FastAPI", "REST API", "Firebase"],
+      skills: ["Node.js", "Express", "Flask", "FastAPI", "REST API", "PostgreSQL", "Firebase"],
     },
     {
       name: "Data Libraries",
@@ -77,7 +77,7 @@ export const skills = {
     },
     {
       name: "Tools & Platforms",
-      skills: ["Git", "GitHub", "Jupyter Notebook", "Google Colab", "VS Code", "Blender"],
+      skills: ["Git", "GitHub", "Docker", "Kubernetes", "Jupyter Notebook", "Google Colab", "VS Code", "Blender"],
     },
   ],
 };
@@ -368,12 +368,31 @@ export const certificates = [
 ];
 
 export const experience = {
+  professional: [
+    {
+      id: "p1",
+      role: "Full Stack Developer Intern",
+      company: "Bitbybit Studio",
+      period: "Aug 2026 – Present",
+      location: "Indonesia",
+      category: "internship" as const,
+      description: "Building AI-powered features, MCP integrations, and backend services across the Bitbybit platform.",
+      achievements: [
+        "Developed AI-powered features including AI Agent Studio, AI Notes, and AI Import/Export capabilities; improved API key provisioning and routing across multiple model providers",
+        "Built internal and public MCP integrations connecting AI agents with business services and ChatGPT, including authentication, tool configuration, and integration documentation",
+        "Developed MCP usage tracking and analytics pipeline using ClickHouse, migrating event tracking from PostHog for improved data accuracy",
+        "Built and maintained backend services with Node.js, Express, and Python; integrated Meta APIs and WhatsApp Cloud API for automated business workflows",
+        "Contributed to WhatsApp automation, AI chatbot capabilities, and workflow/form builder improvements with JSON-based flow configuration",
+        "Investigated and resolved security issues including token validation, access control, and API key handling; deployed through Kubernetes staging environments",
+      ],
+    },
+  ],
   organizational: [
     {
       id: "1",
       role: "Vice of Division Relations & Communication",
       organization: "PUMA Informatics, President University",
-      period: "2025 – Present",
+      period: "2025 – Oct 2026",
       category: "leadership" as const,
       description: "Oversee external communication, event supervision, and faculty-level event planning and execution",
       achievements: [

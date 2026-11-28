@@ -90,6 +90,23 @@ const CV = () => {
           </div>
         </section>
 
+        {/* ── PROFESSIONAL EXPERIENCE ── */}
+        <section className="cv-section">
+          <div className="cv-section-title">PROFESSIONAL EXPERIENCE</div>
+          {experience.professional.map((exp) => (
+            <div key={exp.id} className="cv-entry">
+              <div className="cv-entry-header">
+                <span className="cv-entry-title">{exp.role}</span>
+                <span className="cv-entry-right">{exp.period}</span>
+              </div>
+              <div className="cv-entry-sub">{exp.company} — {exp.location}</div>
+              <ul className="cv-bullets">
+                {exp.achievements.slice(0, 5).map((a, i) => <li key={i}>{a}</li>)}
+              </ul>
+            </div>
+          ))}
+        </section>
+
         {/* ── ORGANIZATIONAL EXPERIENCE ── */}
         <section className="cv-section">
           <div className="cv-section-title">ORGANIZATIONAL EXPERIENCE</div>
